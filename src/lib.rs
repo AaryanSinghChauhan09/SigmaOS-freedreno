@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-freedreno: freedreno component model.
 //!
 //! Real implementation: freedreno_items, events, validation, deterministic storage.
