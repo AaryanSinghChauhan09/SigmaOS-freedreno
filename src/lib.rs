@@ -4,6 +4,9 @@ use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
 
+/// Freedreno/TU Vulkan driver: device table, debug flags, props.
+pub mod freedreno;
+
 /// Locate a backend binary on PATH or in sbin dirs.
 pub fn find_backend(name: &str) -> Option<String> {
     let mut cands = vec![name.to_string()];
