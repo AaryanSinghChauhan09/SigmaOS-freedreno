@@ -1,6 +1,6 @@
 ---
 name: sigmaos-freedreno-maintenance
-description: Maintain SigmaOS-freedreno (system): Freedreno
+description: "Maintain SigmaOS-freedreno (system): Freedreno"
 ---
 
 # SigmaOS-freedreno Maintenance & Parity Skill
