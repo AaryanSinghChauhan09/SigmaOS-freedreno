@@ -7,7 +7,7 @@ description = "Freedreno/Turnip Adreno Vulkan driver model — SoC/chip device t
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-freedreno"]
 depends_on = []
 
 [maturity]
