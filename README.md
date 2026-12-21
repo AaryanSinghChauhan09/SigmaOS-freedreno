@@ -1,6 +1,6 @@
 # SigmaOS-freedreno
 
-- **Description:** Freedreno
+- **Description:** Freedreno/Turnip Adreno Vulkan driver model — SoC/chip device tables
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~383 non-empty LOC
 - **Tests:** `tests/` present
