@@ -3,7 +3,7 @@ name = "SigmaOS-freedreno"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Freedreno"
+description = "Freedreno/Turnip Adreno Vulkan driver model — SoC/chip device tables"
 upstream = []
 
 [contract]
