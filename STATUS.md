@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Freedreno
+- **Description:** Freedreno/Turnip Adreno Vulkan driver model — SoC/chip device tables
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-freedreno` · Version `0.1.0` · Kind `graphics` · Category `Graphics`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
