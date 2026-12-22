@@ -4,7 +4,7 @@ Freedreno
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-freedreno`
 - **Maturity:** Implemented
 - **Language:** rust
 
