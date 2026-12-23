@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Freedreno/Turnip Adreno Vulkan driver model — SoC/chip device tables"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
